@@ -134,6 +134,7 @@ _More community skills coming soon! Submit a PR to add your skill._
 ### Tools
 
 - **[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers)** - Convert documentation websites into Claude Skills
+- **[find-tested-skills](https://github.com/Skillproofdev/find-tested-skills)** - Finds, installs, and runs tested Claude skills for your project. Reads the [SkillProof](https://skillproof.dev) catalog of independently installed-and-scored skills (each with a pass/setup/fails verdict and a /10 score), shows the best matches for your goal, asks which to install, then uses them. Never recommends a skill that scored below plain Claude.
 
 ## ✏️ Creating Your First Skill
 
